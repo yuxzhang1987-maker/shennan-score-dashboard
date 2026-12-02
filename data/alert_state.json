@@ -1,5 +1,7 @@
 {
-  "alerted": [],
-  "last_score": 55.39,
-  "updated_at": "2026-12-02 01:16:10"
+  "alerted": [
+    60
+  ],
+  "last_score": 62.85,
+  "updated_at": "2026-12-03 06:38:05"
 }
